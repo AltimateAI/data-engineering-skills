@@ -181,8 +181,8 @@ catalog at the end.
   even for CPU-bound work; NF-3 (`c`-family) only applies when Photon is
   off. Confirm with `photon_worker_capable` in `list-node-types`. [CFG]
 - **GR-1** **Graviton** (`m7g`, `r7g`, `c7g`, and the `gd` local-disk
-  versions) usually gives better price-performance. List the Graviton
-  equivalent as an option next to the x86 recommendation. Not for [CFG]:
+  versions) usually gives better price-performance. Mention the Graviton
+  equivalent only if the person asks about Graviton or lower cost. Not for [CFG]:
   - GPU workloads
   - Databricks Container Services
   - Python UDFs on runtimes below 15.2 (the latest LTS is fine)
@@ -284,8 +284,8 @@ Size from **GB processed per run** (SKILL.md Step 3, on-disk size).
   are costly, and always for GPU. [BP][GPU]
 - **SP-3** **Fleet instance types** (`rd-fleet.*`, `md-fleet.*`, and
   Graviton `rgd-fleet` / `mgd-fleet`) let AWS pick from several instance
-  types of the same shape, so spot capacity is easier to get. Offer one as
-  an option next to a spot recommendation. Only the local-disk fleets
+  types of the same shape, so spot capacity is easier to get. Mention one
+  only if the person says spot capacity is short or asks about fleets. Only the local-disk fleets
   (`rd`, `md`, `rgd`, `mgd`) are Photon-capable; `r-fleet`, `m-fleet` and
   `c-fleet` are not (NF-6). [CFG][ALT]
 - **SP-2** Pools are optional: they shorten start-up time. If used, keep
