@@ -42,11 +42,12 @@
     },
     {
       "name": "databricks-skills",
-      "description": "Skills for Databricks SQL query optimization",
+      "description": "Skills for Databricks SQL query optimization and starter job cluster configuration on AWS",
       "source": "./",
       "strict": false,
       "skills": [
-        "./skills/databricks/optimizing-databricks-sql"
+        "./skills/databricks/optimizing-databricks-sql",
+        "./skills/databricks/aws-databricks-job-compute-starter"
       ]
     },
     {
